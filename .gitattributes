@@ -6,3 +6,5 @@ expected/** -text -whitespace
 # Captured prompts and fixed-width fixtures intentionally contain trailing spaces.
 outputs/** -text -whitespace
 data/** -text -whitespace
+docs/phase5/*.pdf binary
+docs/phase5/*.zip binary

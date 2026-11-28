@@ -1,0 +1,8 @@
+"""Expose Phase 4's script-style modules to pytest without changing their imports."""
+
+import sys
+from pathlib import Path
+
+
+BACKEND = Path(__file__).resolve().parents[1] / "backend"
+sys.path.insert(0, str(BACKEND))

@@ -34,6 +34,7 @@ class FieldFormat:
         """Return the money field of the given width starting at column start as a number of cents."""
         field = line[start:start + width]
         dollars, dot, cents = field.partition(".")
-        if dot != "." or not dollars.isdigit() or not cents.isdigit() or len(cents) != 2:
+        if (not field.isascii() or dot != "." or not dollars.isdigit()
+                or not cents.isdigit() or len(cents) != 2):
             raise FieldFormatError(f"'{field}' is not a valid money amount")
         return int(dollars) * 100 + int(cents)
