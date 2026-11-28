@@ -22,9 +22,9 @@ class FatalBackEndError(Exception):
 class ErrorLog:
     """Prints failed constraint errors and fatal errors to the terminal."""
 
-    def __init__(self, output=sys.stdout):
+    def __init__(self, output=None):
         """Create an error log that writes to the given stream (the terminal by default)."""
-        self.output = output
+        self.output = sys.stdout if output is None else output
 
     def constraint_failure(self, constraint, description, transaction_line):
         """Report that a transaction broke a business constraint and was skipped."""
