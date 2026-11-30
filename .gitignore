@@ -9,3 +9,6 @@ __pycache__/
 frontend_a/phase2/frontend
 frontend_a/phase2/frontend.exe
 frontend_a/phase3/outputs/
+.pytest_cache/
+.coverage
+htmlcov/

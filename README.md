@@ -16,10 +16,17 @@ Phase 4 (Back End rapid prototype): our original Front End has been replaced by
 `backend/`. See the [Phase 4 design document](docs/Phase4_Design_Document.md) (also as
 `.docx`/`.pdf` in `docs/`).
 
+Phase 5 (Back End unit testing): white box pytest tests for every Back End method
+(statement coverage) plus full path coverage of `TransactionProcessor._buy_game`, in
+`backend_tests/`. The six failures found in the Phase 4 Back End are fixed; all 69 tests
+pass. See the [Phase 5 failure log](docs/Phase5_Failure_Log.md) and the test report in
+`docs/phase5/`.
+
 ## Layout
 
 ```text
 backend/        Phase 4 Back End (Python), with sample input and output files in sample/
+backend_tests/  Phase 5 pytest unit tests for the Back End (run from the repository root)
 frontend_a/     Phase 4 replacement Front End (Front End A): phase2/ has its source and
                 Makefile, phase3/ has its test suite and scripts
 src/, include/  our original (Phase 1-3) Front End source code and headers
@@ -29,7 +36,8 @@ expected/       expected terminal output (.out) and daily transaction file (.etf
 outputs/        actual outputs from the latest test run, plus test_history.log
 scripts/        run_tests.sh, validate_tests.sh, supplemental_tests.py, package_submission.sh
 tests/          TEST_CATALOG.md: what each test is for
-docs/           Phase 4 design document, Phase 3 report and failure log, Phase 2 design documents
+docs/           Phase 4 design document, Phase 5 failure log and report (phase5/), Phase 3 report
+                and failure log, Phase 2 design documents
 archive/        saved outputs of Phase 3 test iterations 1-6 (earlier test harness)
 Project_Docs/   project handout and phase assignments
 ```
@@ -67,6 +75,16 @@ the Merged Daily Transaction File (every Front End daily transaction file joined
 ending with a `00` line). It writes the three new files and prints `ERROR: ...` lines for
 failed constraints. Full details are in the Phase 4 design document.
 
+## Test (Phase 5, Back End unit tests)
+
+```sh
+python3 -m pytest backend_tests -v     # needs pytest; 69 tests
+```
+
+In PyCharm, open the repository root, set the default test runner to pytest (Settings >
+Tools > Python Integrated Tools), and run the `backend_tests` directory. The test report is
+`docs/phase5/Phase5_Test_Report.pdf`; `TestBuyGamePaths` is the path coverage suite.
+
 ## Test (Phase 3, original Front End)
 
 ```sh
@@ -79,7 +97,10 @@ python3 scripts/supplemental_tests.py --label my-run   # optional extra checks
 
 ```sh
 bash scripts/package_phase4.sh       # Phase 4: creates submission/CSCI3060U_Phase4_BackEnd.zip (.py files + sample inputs)
+bash scripts/package_phase5.sh       # Phase 5: creates submission/CSCI3060U_Phase5_BackEnd_and_Tests.zip (Back End + tests), then runs the tests from the unzipped copy
 bash scripts/package_submission.sh   # Phase 3: creates submission/CSCI3060U_Phase3.zip
 ```
 
 For Phase 4, submit `docs/Phase4_Design_Document.pdf` and the Back End zip separately on Canvas.
+
+For Phase 5, submit `docs/phase5/Phase5_Test_Report.pdf` and the Phase 5 zip separately on Canvas.
