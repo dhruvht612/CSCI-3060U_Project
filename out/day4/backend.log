@@ -1,0 +1,1 @@
+ERROR: Failed constraint (unique user name): user 'dupuser' already exists. Transaction: '01 dupuser         SS 000000.00'

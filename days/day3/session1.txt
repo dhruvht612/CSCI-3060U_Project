@@ -1,0 +1,8 @@
+login
+newgamer
+sell
+Newgamer Quest
+30.00
+sell
+Hollow Knight
+logout

@@ -1,0 +1,11 @@
+login
+fullgamer
+sell
+Celeste
+20.00
+buy
+ExistingGame
+seller1
+buy
+Celeste
+logout

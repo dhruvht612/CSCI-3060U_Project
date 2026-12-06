@@ -1,0 +1,6 @@
+login
+newgamer
+buy
+Fresh Game
+fullgamer
+logout

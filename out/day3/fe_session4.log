@@ -1,0 +1,27 @@
+Enter command:
+Enter username:
+Login successful. Welcome buyer1 (BS).
+Enter command:
+Error: permission denied.
+Enter command:
+Logout successful.
+Enter command:
+Enter username:
+Login successful. Welcome fullgamer (FS).
+Enter command:
+Enter game name:
+Error: game name already exists.
+Enter command:
+Enter game name:
+Enter price:
+Error: invalid price.
+Enter command:
+Enter game name:
+Enter price:
+Game Fresh Game listed for sale at 5.00.
+Enter command:
+Enter game name:
+Error: game not available until next session.
+Enter command:
+Logout successful.
+Enter command:

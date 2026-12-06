@@ -1,0 +1,6 @@
+login
+lowcredit
+buy
+Celeste
+fullgamer
+logout

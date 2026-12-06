@@ -1,0 +1,15 @@
+login
+lowcredit
+buy
+ExistingGame
+seller1
+logout
+login
+buyer1
+buy
+OwnedGame
+seller1
+buy
+Max Price Game
+seller1
+logout

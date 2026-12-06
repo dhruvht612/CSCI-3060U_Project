@@ -1,0 +1,16 @@
+login
+admin
+create
+newgamer
+FS
+create
+buyer1
+create
+thisnameistoolong1
+create
+fifteencharuser
+BS
+create
+badtype
+full-standard
+logout

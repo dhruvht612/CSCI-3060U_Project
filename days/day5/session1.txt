@@ -1,0 +1,6 @@
+login
+exactbuyer
+buy
+ExistingGame
+seller1
+logout

@@ -1,7 +1,11 @@
 build/
 .opencode
 .vscode
-submission
+# submission/ holds build zips; only the Phase 6 graded files are tracked
+submission/*
+!submission/daily_inputs/
+!submission/merged_dtf.txt
+!submission/day[1-5]/
 __pycache__/
 *.pyc
 .opencode

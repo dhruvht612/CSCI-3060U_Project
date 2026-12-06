@@ -1,0 +1,6 @@
+OwnedGame                  buyer1         
+AdminQuest                 adminfan       
+TenDollarGame              exactbuyer     
+Hollow Knight              newgamer       
+ExistingGame               fullgamer      
+END                                       

@@ -1,0 +1,24 @@
+Enter command:
+Enter username:
+Login successful. Welcome admin (AA).
+Enter command:
+Enter username:
+Enter user type:
+User newgamer created.
+Enter command:
+Enter username:
+Error: username already exists.
+Enter command:
+Enter username:
+Error: username too long.
+Enter command:
+Enter username:
+Enter user type:
+User fifteencharuser created.
+Enter command:
+Enter username:
+Enter user type:
+Error: invalid user type.
+Enter command:
+Logout successful.
+Enter command:

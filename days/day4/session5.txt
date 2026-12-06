@@ -1,0 +1,6 @@
+login
+acctmgr
+create
+dupuser
+SS
+logout

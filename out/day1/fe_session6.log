@@ -1,0 +1,15 @@
+Enter command:
+Enter username:
+Login successful. Welcome admin (AA).
+Enter command:
+Enter username:
+User delete1 deleted.
+Enter command:
+Enter username:
+Error: user does not exist.
+Enter command:
+Enter username:
+Error: cannot delete yourself.
+Enter command:
+Logout successful.
+Enter command:

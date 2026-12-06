@@ -1,0 +1,12 @@
+ExistingGame               seller1         015.00
+TenDollarGame              seller1         010.00
+OwnedGame                  seller1         020.00
+AdminQuest                 selleradmin     020.00
+Space Adventure            seller1         015.00
+Star Seller                seller1         010.00
+Hollow Knight              seller1         015.00
+Max Price Game             seller1         999.99
+Celeste                    fullgamer       020.00
+Newgamer Quest             newgamer        030.00
+Fresh Game                 fullgamer       005.00
+END                                        000.00
