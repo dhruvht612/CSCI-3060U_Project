@@ -1,0 +1,14 @@
+login
+admin
+addcredit
+1000.00
+lowcredit
+addcredit
+0.01
+lowcredit
+addcredit
+100.00
+ghostuser
+addcredit
+abc
+logout

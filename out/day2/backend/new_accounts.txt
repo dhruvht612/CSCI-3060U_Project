@@ -1,0 +1,14 @@
+admin           AA 005000.00
+acctmgr         AM 000000.00
+buyer1          BS 000650.00
+seller1         SS 000540.00
+seller2         SS 000500.00
+lowcredit       BS 001005.00
+exactbuyer      BS 000000.00
+selleradmin     AA 000100.00
+adminfan        BS 000500.00
+fullgamer       FS 000285.00
+newgamer        FS 000185.00
+fifteencharuser BS 000025.00
+helper          BS 000000.00
+END                000000.00

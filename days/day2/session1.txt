@@ -1,0 +1,11 @@
+login
+newgamer
+addcredit
+200.00
+buy
+Hollow Knight
+seller1
+buy
+Hollow Knight
+seller1
+logout

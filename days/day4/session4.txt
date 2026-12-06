@@ -1,0 +1,7 @@
+login
+admin
+refund
+buyer1
+newgamer
+10.00
+logout

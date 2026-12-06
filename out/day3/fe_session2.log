@@ -1,0 +1,19 @@
+Enter command:
+Enter username:
+Login successful. Welcome admin (AA).
+Enter command:
+Enter buyer username:
+Enter seller username:
+Enter amount:
+Refund of 15.00 from seller1 to newgamer complete.
+Enter command:
+Enter buyer username:
+Error: user does not exist.
+Enter command:
+Enter buyer username:
+Enter seller username:
+Enter amount:
+Error: insufficient credit.
+Enter command:
+Logout successful.
+Enter command:

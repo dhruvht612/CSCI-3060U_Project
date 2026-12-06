@@ -1,0 +1,36 @@
+Enter command:
+Enter username:
+Login successful. Welcome acctmgr (AM).
+Enter command:
+Enter username:
+Enter user type:
+User helper created.
+Enter command:
+Enter username:
+Enter user type:
+Error: account managers cannot create admins.
+Enter command:
+Error: permission denied.
+Enter command:
+Error: permission denied.
+Enter command:
+Enter amount:
+Enter username:
+Added 50.00 credit to buyer1.
+Enter command:
+Active accounts:
+admin - AA - 5000.00
+acctmgr - AM - 0.00
+buyer1 - BS - 550.00
+seller1 - SS - 500.00
+seller2 - SS - 500.00
+delete1 - FS - 100.00
+lowcredit - BS - 5.00
+exactbuyer - BS - 10.00
+selleradmin - AA - 100.00
+adminfan - BS - 500.00
+fullgamer - FS - 300.00
+helper - BS - 0.00
+Enter command:
+Logout successful.
+Enter command:

@@ -1,0 +1,21 @@
+Enter command:
+Enter username:
+Login successful. Welcome admin (AA).
+Enter command:
+Enter amount:
+Enter username:
+Added 1000.00 credit to lowcredit.
+Enter command:
+Enter amount:
+Enter username:
+Error: session credit limit exceeded.
+Enter command:
+Enter amount:
+Enter username:
+Error: user does not exist.
+Enter command:
+Enter amount:
+Error: invalid amount.
+Enter command:
+Logout successful.
+Enter command:

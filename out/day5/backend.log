@@ -1,0 +1,1 @@
+ERROR: Failed constraint (negative balance): user 'exactbuyer' has only 5.00 credit, needs 15.00. Transaction: '04 Space Adventure            seller1         exactbuyer      015.00'
