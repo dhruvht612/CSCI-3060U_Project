@@ -1,0 +1,15 @@
+06 newgamer        FS 000200.00
+04 Hollow Knight              seller1         newgamer        015.00
+00                    000000.00
+03 Celeste                    fullgamer       020.00
+04 ExistingGame               seller1         fullgamer       015.00
+00                    000000.00
+00                    000000.00
+00                    000000.00
+06 lowcredit       BS 001000.00
+00                    000000.00
+00                    000000.00
+00                    000000.00
+06 fifteencharuser BS 000025.00
+00                    000000.00
+00                    000000.00

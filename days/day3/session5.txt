@@ -1,0 +1,11 @@
+login
+acctmgr
+delete
+helper
+delete
+admin
+refund
+fifteencharuser
+seller2
+5.00
+logout

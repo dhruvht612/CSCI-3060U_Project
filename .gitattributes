@@ -8,3 +8,7 @@ outputs/** -text -whitespace
 data/** -text -whitespace
 docs/phase5/*.pdf binary
 docs/phase5/*.zip binary
+# Phase 6: fixed-width session inputs and daily/weekly outputs, kept byte-for-byte (LF, trailing spaces)
+days/** -text -whitespace
+out/** -text -whitespace
+submission/** -text -whitespace

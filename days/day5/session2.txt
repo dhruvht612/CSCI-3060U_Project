@@ -1,0 +1,6 @@
+login
+exactbuyer
+buy
+Space Adventure
+seller1
+logout

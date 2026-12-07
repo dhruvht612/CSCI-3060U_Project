@@ -77,7 +77,9 @@ std::vector<OwnedGame> FileManager::readCollection() const {
 // Adds the given lines to the end of the daily transaction file, one per line.
 // Appending means a second session in the same run adds to the file instead of replacing it.
 void FileManager::appendTransactions(const std::vector<std::string>& lines) const {
-    std::ofstream file(transactionFile, std::ios::app);
+    // Binary mode so every platform writes "\n" line endings: on Windows, text mode
+    // writes "\r\n", which mixes line endings in the merged file (Phase 6 defect log #5).
+    std::ofstream file(transactionFile, std::ios::app | std::ios::binary);
     for (const std::string& line : lines) {
         file << line << "\n";
     }

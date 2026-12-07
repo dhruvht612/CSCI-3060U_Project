@@ -1,0 +1,8 @@
+sell
+login
+exactbuyer
+buy
+TenDollarGame
+seller1
+foo
+logout

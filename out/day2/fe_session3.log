@@ -1,0 +1,23 @@
+Enter command:
+Enter username:
+Login successful. Welcome lowcredit (BS).
+Enter command:
+Enter game name:
+Enter seller username:
+Error: insufficient credit.
+Enter command:
+Logout successful.
+Enter command:
+Enter username:
+Login successful. Welcome buyer1 (BS).
+Enter command:
+Enter game name:
+Enter seller username:
+Error: game already owned.
+Enter command:
+Enter game name:
+Enter seller username:
+Error: insufficient credit.
+Enter command:
+Logout successful.
+Enter command:

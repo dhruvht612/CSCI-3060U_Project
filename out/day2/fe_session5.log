@@ -1,0 +1,52 @@
+Enter command:
+Error: you must log in first.
+Enter command:
+Enter username:
+Login successful. Welcome buyer1 (BS).
+Enter command:
+Enter search query:
+Games matching "hollow":
+Hollow Knight - seller1 - 15.00
+Users matching "hollow":
+No users found.
+Enter command:
+Games for sale:
+ExistingGame - seller1 - 15.00
+TenDollarGame - seller1 - 10.00
+OwnedGame - seller1 - 20.00
+AdminQuest - selleradmin - 20.00
+Space Adventure - seller1 - 15.00
+Star Seller - seller1 - 10.00
+Hollow Knight - seller1 - 15.00
+Max Price Game - seller1 - 999.99
+Enter command:
+Logout successful.
+Enter command:
+Enter username:
+Login successful. Welcome admin (AA).
+Enter command:
+Active accounts:
+admin - AA - 5000.00
+acctmgr - AM - 0.00
+buyer1 - BS - 650.00
+seller1 - SS - 510.00
+seller2 - SS - 500.00
+lowcredit - BS - 5.00
+exactbuyer - BS - 0.00
+selleradmin - AA - 100.00
+adminfan - BS - 500.00
+fullgamer - FS - 300.00
+newgamer - FS - 0.00
+fifteencharuser - BS - 0.00
+helper - BS - 0.00
+Enter command:
+Enter search query:
+Games matching "SELLER":
+Star Seller - seller1 - 10.00
+Users matching "SELLER":
+seller1
+seller2
+selleradmin
+Enter command:
+Logout successful.
+Enter command:

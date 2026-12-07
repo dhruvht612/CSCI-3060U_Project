@@ -1,0 +1,14 @@
+login
+seller1
+sell
+Hollow Knight
+15.00
+sell
+TooPricey
+1000.00
+sell
+This Game Name Is Way Too Long
+sell
+Max Price Game
+999.99
+logout

@@ -1,0 +1,4 @@
+OwnedGame                  buyer1         
+AdminQuest                 adminfan       
+TenDollarGame              exactbuyer     
+END                                       

@@ -1,0 +1,21 @@
+Enter command:
+Enter username:
+Login successful. Welcome seller1 (SS).
+Enter command:
+Enter game name:
+Enter price:
+Game Hollow Knight listed for sale at 15.00.
+Enter command:
+Enter game name:
+Enter price:
+Error: invalid price.
+Enter command:
+Enter game name:
+Error: game name too long.
+Enter command:
+Enter game name:
+Enter price:
+Game Max Price Game listed for sale at 999.99.
+Enter command:
+Logout successful.
+Enter command:

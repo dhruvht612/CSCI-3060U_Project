@@ -1,0 +1,15 @@
+login
+acctmgr
+create
+helper
+BS
+create
+bossman
+AA
+buy
+sell
+addcredit
+50.00
+buyer1
+listaccounts
+logout

@@ -1,0 +1,8 @@
+login
+dupuser
+sell
+Dup Game
+12.50
+addcredit
+40.00
+logout

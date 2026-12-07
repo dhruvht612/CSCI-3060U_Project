@@ -1,0 +1,5 @@
+login
+fifteencharuser
+addcredit
+25.00
+logout

@@ -1,0 +1,4 @@
+02 seller2         SS 000495.00
+01 dupuser         FS 000000.00
+06 exactbuyer      BS 000020.00
+00                    000000.00

@@ -1,0 +1,11 @@
+login
+admin
+delete
+seller2
+create
+dupuser
+FS
+addcredit
+20.00
+exactbuyer
+logout
