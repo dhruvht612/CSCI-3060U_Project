@@ -76,4 +76,4 @@ echo "Ran $test_count tests. Actual outputs saved in phase3/$run_dir/"
 echo
 
 # ---- 4. Compare this run's outputs against the expected outputs ----
-./check_outputs.sh "$run_dir"
+bash ./check_outputs.sh "$run_dir"

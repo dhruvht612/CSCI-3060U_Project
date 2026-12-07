@@ -22,9 +22,41 @@ Phase 5 (Back End unit testing): white box pytest tests for every Back End metho
 pass. See the [Phase 5 failure log](docs/Phase5_Failure_Log.md) and the test report in
 `docs/phase5/`.
 
+Phase 6 (integration and delivery): `daily.sh` and `weekly.sh` run Front End A and the Back End
+together over five days of transaction sessions. See [Phase 6: build and run](#phase-6-build-and-run)
+below and the [Phase 6 report](docs/phase6_report.md) (integration defect log, TA user guide,
+assumptions).
+
+## Phase 6: build and run
+
+```sh
+make -C frontend_a/phase2        # build the Front End (or: g++ -std=c++17 frontend_a/phase2/src/*.cpp -o frontend_a/phase2/frontend)
+
+# One day: run every days/day1/session*.txt through the Front End, merge the
+# transaction files, run the Back End; outputs go to out/day1/
+bash daily.sh 1 days/initial/currentaccounts.txt days/initial/availablegames.txt days/initial/gamescollection.txt
+bash daily.sh -i 1 ...              # interactive: type one session live instead
+bash daily.sh -o OUT_DIR some/folder ACCOUNTS GAMES COLLECTION   # any folder of session*.txt files
+
+bash weekly.sh                      # days 1-5, each starting from the previous day's out/dayN/ files
+bash scripts/check_weekly.sh     # weekly.sh + compare all end-of-day files with days/expected/
+bash scripts/package_phase6.sh   # refresh submission/ (graded files) and build submission/CSCI3060U_Phase6.zip
+```
+
+| Path | What it is |
+|---|---|
+| `days/initial/` | day 1 starting accounts, available games and games collection files |
+| `days/dayN/session*.txt` | the transaction sessions for day N (one Front End run each) |
+| `days/expected/dayN/` | hand-checked end-of-day files used by `check_weekly.sh` |
+| `out/dayN/` | per-session transaction files and logs, `merged_dtf.txt`, `backend.log`, and the day's new `currentaccounts.txt`, `availablegames.txt`, `gamescollection.txt` |
+| `submission/` | graded copies: `daily_inputs/`, `merged_dtf.txt`, `day1/` ... `day5/` |
+
 ## Layout
 
 ```text
+daily.sh, weekly.sh  Phase 6 daily and weekly run scripts
+days/, out/     Phase 6 session inputs and daily/weekly outputs
+docs/ai_usage/  Markdown copies of every phase's AI usage disclosure (originals: Phase*_AI_*.docx)
 backend/        Phase 4 Back End (Python), with sample input and output files in sample/
 backend_tests/  Phase 5 pytest unit tests for the Back End (run from the repository root)
 frontend_a/     Phase 4 replacement Front End (Front End A): phase2/ has its source and
